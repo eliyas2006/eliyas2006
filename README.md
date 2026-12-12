@@ -1,8 +1,14 @@
-# Hi, I'm Eliyas J
+&#x20;\<div align="center">
 
-\<div align="center">
+# Hi, I'm Eliyas J 👋
 
-### Computer Science Undergraduate • Software Developer • Aspiring Data Engineer
+### Full-Stack Developer · Aspiring Data Engineer · AI/ML Enthusiast
+
+Building practical software solutions, exploring intelligent systems, and solving real-world problems through technology.
+
+
+\
+
 
 \</div>
 
@@ -10,128 +16,168 @@
 
 ## About Me
 
-I'm Eliyas, a Computer Science and Engineering undergraduate at Sri Eshwar College of Engineering, Coimbatore. I enjoy building software applications and exploring how technology can solve real-world problems.
+I'm Eliyas, a Computer Science and Engineering undergraduate at **Sri Eshwar College of Engineering**, passionate about building scalable applications and data-driven solutions.
 
-My interests include software development, data engineering, artificial intelligence, and problem-solving. I've worked on projects involving full-stack web development, data analysis, database management, and AI-powered applications.
+I enjoy working across full-stack development, artificial intelligence, and data engineering. I like understanding problems deeply, designing practical solutions, and transforming ideas into functional applications.
 
-I enjoy learning new technologies, experimenting with ideas, and developing practical solutions. Currently, I'm strengthening my skills in Java, Python, SQL, and modern web technologies while looking for opportunities to gain industry experience and collaborate on meaningful projects.
+Currently, I'm strengthening my foundations in Data Structures and Algorithms, Java, Python, SQL, and modern web technologies while exploring opportunities to grow as a software and data engineer.
 
 - 🎓 BE Computer Science and Engineering (2025–2029)
-- 📊 CGPA: 9.46/10
-- 💻 100+ LeetCode problems solved
-- ⚡ 1100+ Skillrack problems solved
 - 📍 Coimbatore, Tamil Nadu, India
+- 📚 CGPA: 9.46/10
+- 💻 Interested in Full-Stack Development and Data Engineering
+- 🧠 Solved 100+ problems on LeetCode
+- ⚡ Solved 1100+ problems on Skillrack
+- 🎯 Seeking opportunities to learn, collaborate, and build impactful products.
 
 ---
 
-## 💻 Tech Stack
+## Technical Skills
 
 **Programming Languages**
 
 \<p> \<img src="[https://skillicons.dev/icons?i=java,python,c,cpp,js](https://skillicons.dev/icons?i=java,python,c,cpp,js)" /> \</p>
 
-**Web Development**
+**Frontend Development**
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs](https://skillicons.dev/icons?i=html,css,react,nodejs)" />
+\<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
 \</p>
 
-**Databases & Platforms**
+**Backend Development**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs](https://skillicons.dev/icons?i=nodejs)" /> \</p>
+
+**Databases and Platforms**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase](https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase)" /> \</p>
+
+**Tools and Development Environment**
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase](https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase)" />
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,jupyter](https://skillicons.dev/icons?i=git,github,vscode,jupyter)" />
 \</p>
 
-**Tools**
+**Core Concepts**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- SQL and Relational Databases
 
 ---
 
-## 📊 GitHub Stats
+## Featured Projects
+
+### 1. Flight Delay Analysis Dashboard
+
+**Tech Stack:** Python · Django · Pandas · HTML · CSS
+
+- Developed an interactive analytics dashboard for flight delay analysis.
+- Preprocessed flight datasets using Pandas.
+- Identified flight delay patterns and presented insights through dynamic visualizations.
+
+### 2. CrimeMind AI – AI-Powered Crime Intelligence Platform
+
+**Tech Stack:** React · PostgreSQL · Gemini API · Python · NetworkX · Recharts
+
+- Built an AI-powered crime intelligence platform.
+- Enabled investigators to query crime data using natural language in English and Kannada.
+- Implemented crime hotspot detection and criminal network analysis.
+- Generated explainable insights with secure, role-based access control.
+
+### 3. Tamil Nadu Scheme Assistant
+
+**Tech Stack:** React · HTML · CSS · JavaScript · Node.js · Supabase
+
+- Developed a government scheme recommendation platform.
+- Analyzes user eligibility and recommends suitable schemes from 30+ Tamil Nadu welfare programs.
+- Implemented dynamic filtering, eligibility validation, and personalized recommendations.
+- Developed responsive interfaces and REST APIs.
+
+### 4. Kindred – Demand-First Donation Platform
+
+**Tech Stack:** React · Vite · Tailwind CSS · Firebase Authentication · Cloud Firestore · Recharts
+
+- Built a platform connecting donors with organizations based on actual needs.
+- Incorporated urgency, inventory, location, and trust score into the platform.
+- Implemented role-based authentication and organization management.
+- Developed donation lifecycle tracking and impact dashboards.
+
+---
+
+## LeetCode Progress
 
 \<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=eliyas2006&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=eliyas2006\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+\<a href="[https://leetcode.com/u/eliyas_xxx6/](https://leetcode.com/u/eliyas_xxx6/)">
+
+\<img src="[https://leetcard.jacoblin.cool/eliyas_xxx6?theme=dark&font=Fira+Code&ext=heatmap](https://leetcard.jacoblin.cool/eliyas_xxx6?theme=dark\&font=Fira+Code\&ext=heatmap)" width="90%" alt="LeetCode statistics and activity heatmap"/>
+
+\</a>
+
+**100+ Problems Solved | Consistency • Problem Solving • Growth**
+
+\</div>
+
+---
+
+## GitHub Statistics
+
+\<div align="center">
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=eliyas2006&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=eliyas2006\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
 
 \<img height="170" src="[https://github-readme-streak-stats.herokuapp.com/?user=eliyas2006&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=eliyas2006\&theme=tokyonight\&hide_border=true)" />
 
 \<br/>
 
-\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=eliyas2006&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=eliyas2006\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=eliyas2006&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=eliyas2006\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
 
 \</div>
 
 ---
 
-## 🚀 Featured Projects
-
-### Flight Delay Analysis Dashboard
-
-**Tech Stack:** Django, Python, Pandas, HTML, CSS
-
-- Developed an interactive dashboard to analyze flight delay patterns.
-- Processed flight datasets using Pandas.
-- Presented analytical insights through dynamic visualizations.
-
-### CrimeMind AI – AI-Powered Crime Intelligence Platform
-
-**Tech Stack:** React, PostgreSQL, Gemini API, Python, NetworkX, Recharts
-
-- Developed an AI-powered crime intelligence platform.
-- Enabled natural language queries in English and Kannada.
-- Implemented crime hotspot detection and criminal network analysis.
-- Incorporated explainable insights and role-based access control.
-
-### Tamil Nadu Scheme Assistant
-
-**Tech Stack:** React, JavaScript, Node.js, Supabase
-
-- Built a government scheme recommendation platform.
-- Evaluates eligibility and recommends suitable schemes from 30+ Tamil Nadu welfare programs.
-- Implemented dynamic filtering and personalized recommendations.
-
-### Kindred – Demand-First Donation Platform
-
-**Tech Stack:** React, Vite, Tailwind CSS, Firebase, Recharts
-
-- Developed a platform connecting donors with organizations based on actual needs.
-- Implemented role-based authentication and organization management.
-- Built donation lifecycle tracking and impact dashboards.
-
----
-
-## 📈 Contribution Graph
+## Contribution Activity
 
 \<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=eliyas2006&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=eliyas2006\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub Contribution Graph"/>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=eliyas2006&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=eliyas2006\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub contribution activity"/>
 
 \</div>
 
 ---
 
-## 🏆 Achievements & Certifications
+## Certifications
 
-- Second Runner-Up – Code Insomnia 24-Hour Coding Contest.
-- Winning Delegation Team – Inter-College MUN x Hackathon.
-- NPTEL – The Joy of Computing using Python (Elite + Silver).
-- Data Structures & Algorithms – Udemy.
+- **NPTEL:** The Joy of Computing using Python – Elite + Silver Rank.
+- **Udemy:** Data Structures & Algorithms – Problem-solving and algorithmic thinking.
 
 ---
 
-## 🌐 Connect With Me
+## Achievements
 
-- **GitHub:** [eliyas2006](https://github.com/eliyas2006)
-- **LinkedIn:** [Eliyas J](https://www.linkedin.com/in/eliyas-j-a81781381/)
-- **LeetCode:** [eliyas_xxx6](https://leetcode.com/u/eliyas_xxx6/)
+- 🏆 Second Runner-Up – Code Insomnia 24-Hour Coding Contest, Sri Eshwar College of Engineering.
+- 🥇 Winning Delegation Team – Inter-College Model United Nations (MUN) x Hackathon, Sri Eshwar College of Engineering.
+- 💻 Solved 100+ LeetCode problems.
+- ⚡ Solved 1100+ Skillrack problems.
 
 ---
+
+## Let's Connect
+
+I'm open to learning opportunities, technical collaborations, internships, and building interesting projects with fellow developers.
 
 \<div align="center">
 
-*"Building, learning, and improving one project at a time."*
+
+
+
+
+
+
+\<br/>
+
+**"Learn continuously. Build meaningfully. Improve every day."**
 
 \</div>
